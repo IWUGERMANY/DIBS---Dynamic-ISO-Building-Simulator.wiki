@@ -4,7 +4,7 @@ Welcome to the Dynamic-ISO-Building-Simulator wiki!
 A Step-by-step instruction for installing Anaconda and DIBS are provided in this [PDF document](https://github.com/IWUGERMANY/DIBS---Dynamic-ISO-Building-Simulator/blob/master/doc/DIBS_installation_guide.pdf).
 
 ## Documentation 
-Full documentation of the structure of DIBS (methodology and data generation) has been bundled in a PDF document which can be found in this repository. [Open PDF document](https://github.com/IWUGERMANY/DIBS---Dynamic-ISO-Building-Simulator/blob/master/doc/DIBS_further_information.pdf).
+Full documentation of the structure of DIBS (methodology and data generation) has been bundled in a PDF document which can be found in this repository. [Open PDF document](https://github.com/IWUGERMANY/DIBS---Dynamic-ISO-Building-Simulator/blob/master/doc/DIBS_documentation.pdf).
 
 ## Runtime of DIBS
 A runtime calculation on two different devices can be found [here](https://github.com/IWUGERMANY/DIBS---Dynamic-ISO-Building-Simulator/blob/master/doc/DIBS_calculation_times.pdf).
