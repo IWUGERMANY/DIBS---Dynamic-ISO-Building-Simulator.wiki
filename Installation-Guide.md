@@ -1,0 +1,1 @@
+Step-by-step instructions for installing Anaconda and using the DIBS are provided in this [PDF document](https://github.com/IWUGERMANY/DIBS---Dynamic-ISO-Building-Simulator/blob/master/doc/DIBS_installation_guide.pdf).
