@@ -15,6 +15,8 @@ Scatterplot of space heating demand (x-axis) compared to measured consumption (y
 
 <br/><br/>
 
+: Statistical analysis of model results for space heating and their performance against measurements for the entire Stock (ALL) and individual usage categories 
+
 |Catregory|Consumption Mean [kWh/m2a]|Demand Mean [kWh/m2a]|Bias [kWh/m2a]|PBias [%]|MAE [kWh/m2a]|MAPE [%]|
 |:--------|:-------------------------|:--------------------|:-------------|:--------|:------------|:-------|
 |BHRC|128.92|219.56|90.64|70.31|170.58|184.21|
@@ -46,6 +48,8 @@ Validation of electricity demand by comparing against measured values. (blue box
 Scatterplot of electricity demand (x-axis) compared to measured consumption (y-axis) and trendlines for entire simulated non-domestic building population (411 buildings) and for each usage category group.
 
 <br/><br/>
+
+Statistical analysis of model results for electricity and their performance against measurements for the entire Stock (ALL) and individual usage categories
 
 |Catregory|Consumption Mean [kWh/m2a]|Demand Mean [kWh/m2a]|Bias [kWh/m2a]|PBias [%]|MAE [kWh/m2a]|MAPE [%]|
 |:--------|:-------------------------|:--------------------|:-------------|:--------|:------------|:-------|
