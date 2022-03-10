@@ -5,7 +5,6 @@ This page presents the main findings of the validation using the data set of 464
 ![Validation of heating demand by comparing against measured values. (blue boxes are demand, red boxes measured values)](https://github.com/IWUGERMANY/DIBS---Dynamic-ISO-Building-Simulator/blob/master/doc/img/heat_boxplot_all.png)
 Validation of heating demand by comparing against measured values. (blue boxes are demand, red boxes measured values)
 
-
 ![Scatterplot of space heating demand (x-axis) compared to measured consumption (y-axis) and trendlines for entire simulated non-domestic building population (406 buildings) and for each usage category group.](https://github.com/IWUGERMANY/DIBS---Dynamic-ISO-Building-Simulator/blob/master/doc/img/scatterplot_heat_verbrauch_bedarf_dibs_hk_geb_trends.png)
 Scatterplot of space heating demand (x-axis) compared to measured consumption (y-axis) and trendlines for entire simulated non-domestic building population (406 buildings) and for each usage category group.
 
