@@ -15,7 +15,7 @@ Scatterplot of space heating demand (x-axis) compared to measured consumption (y
 
 <br/><br/>
 
-: Statistical analysis of model results for space heating and their performance against measurements for the entire Stock (ALL) and individual usage categories 
+Statistical analysis of model results for space heating and their performance against measurements for the entire Stock (ALL) and individual usage categories 
 
 |Catregory|Consumption Mean [kWh/m2a]|Demand Mean [kWh/m2a]|Bias [kWh/m2a]|PBias [%]|MAE [kWh/m2a]|MAPE [%]|
 |:--------|:-------------------------|:--------------------|:-------------|:--------|:------------|:-------|
