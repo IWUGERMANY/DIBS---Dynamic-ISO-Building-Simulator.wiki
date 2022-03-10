@@ -15,7 +15,7 @@ Scatterplot of space heating demand (x-axis) compared to measured consumption (y
 
 <br/><br/>
 
-|Catregory|Consumption Mean [kwh/m2a]|Demand Mean [kwh/m2a]|Bias [kwh/m2a]|PBias [%]|MAE [kwh/m2a]|MAPE [%]|
+|Catregory|Consumption Mean [kWh/m2a]|Demand Mean [kWh/m2a]|Bias [kWh/m2a]|PBias [%]|MAE [kWh/m2a]|MAPE [%]|
 |:--------|:-------------------------|:--------------------|:-------------|:--------|:------------|:-------|
 |BHRC|128.92|219.56|90.64|70.31|170.58|184.21|
 |OAGB|124.76|113.84|-10.91|-8.74|54.31|90.66|
@@ -47,7 +47,7 @@ Scatterplot of electricity demand (x-axis) compared to measured consumption (y-a
 
 <br/><br/>
 
-|Catregory|Consumption Mean [kwh/m2a]|Demand Mean [kwh/m2a]|Bias [kwh/m2a]|PBias [%]|MAE [kwh/m2a]|MAPE [%]|
+|Catregory|Consumption Mean [kWh/m2a]|Demand Mean [kWh/m2a]|Bias [kWh/m2a]|PBias [%]|MAE [kWh/m2a]|MAPE [%]|
 |:--------|:-------------------------|:--------------------|:-------------|:--------|:------------|:-------|
 |BHRC|29.51|57.19|27.69|93.84|39.76|262.19|
 |OAGB|31.82|25.7|-6.12|-19.24|24.84|24815.45|
