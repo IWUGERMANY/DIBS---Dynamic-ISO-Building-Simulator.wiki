@@ -13,6 +13,21 @@ Validation of heating demand by comparing against measured values. (blue boxes a
 </p>
 Scatterplot of space heating demand (x-axis) compared to measured consumption (y-axis) and trendlines for entire simulated non-domestic building population (406 buildings) and for each usage category group.
 
+<br/><br/>
+
+|Catregory|Consumption Mean [kwh/m2a]|Demand Mean [kwh/m2a]|Bias [kwh/m2a]|PBias [%]|MAE [kwh/m2a]|MAPE [%]|
+|:--------|:-------------------------|:--------------------|:-------------|:--------|:------------|:-------|
+|ALL|125,43|150,65|25,22|20,11|99,99|167,23|
+|BHRC|128,92|219,56|90,64|70,31|170,58|184,21|
+|OAGB|124,76|113,84|-10,91|-8,74|54,31|90,66|
+|RaUT|89,54|348,15|258,61|288,81|268,25|381,61|
+|HC|129,52|181,2|51,68|39,9|93,84|91,44|
+|CuLe|117,21|196,76|79,56|67,88|102,41|129,44|
+|Trade|96,01|115,44|19,43|20,24|53,66|854,56|
+|PWWO|128,5|69,99|-58,51|-45,53|102,07|153,82|
+|Sch|122,55|219,59|97,04|79,19|121,45|159,18|
+|SF|157,14|118,2|-38,95|-24,79|79,96|52,95|
+|TU|153,7|186,69|32,99|21,46|46,17|30,18|
 
 <br/><br/>
 
