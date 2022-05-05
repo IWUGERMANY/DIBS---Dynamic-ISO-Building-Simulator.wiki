@@ -58,4 +58,5 @@ The following input parameters are used in the building simulation:
 | heating_emission_system| The type of cooling system | - |
 | cooling_supply_system| How the heat is distributed to the building | - |
 | cooling_emission_system| How the cooling energy is distributed to the building | - |
+| dhw_system| Is there hot water generation in the building and which system provides it | - |
  
