@@ -55,8 +55,8 @@ The following input parameters are used in the building simulation:
 | max_heating_energy_per_floor_area| Maximum heating load per floor area. Set to no.inf for unrestricted heating | W |
 | max_cooling_energy_per_floor_area| Maximum cooling load. Set to -np.inf for unrestricted cooling | W |
 | heating_supply_system| The type of heating system | - |
-| heating_emission_system| The type of cooling system | - |
-| cooling_supply_system| How the heat is distributed to the building | - |
+| cooling_supply_system| The type of cooling system | - |
+| heating_emission_system| How the heat is distributed to the building | - |
 | cooling_emission_system| How the cooling energy is distributed to the building | - |
 | dhw_system| Is there hot water generation in the building and which system provides it | - |
  
